@@ -1,0 +1,4 @@
+2026-04-12 14:31:09,139 - root - INFO - enter the dta ingestion method or component
+2026-04-12 14:31:09,139 - root - INFO - read the dataset as dataframe
+2026-04-12 14:31:09,153 - root - INFO - train test split initated
+2026-04-12 14:31:09,169 - root - INFO - ingestion of the data is compleated
