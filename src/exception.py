@@ -1,5 +1,5 @@
 import sys
-
+from src.logger import logging
 def error_message_detail(error, error_detail: sys) -> str:
     """
     Returns a formatted error message with file name and line number.
