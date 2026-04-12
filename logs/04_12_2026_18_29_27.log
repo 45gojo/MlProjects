@@ -1,0 +1,9 @@
+2026-04-12 18:29:27,166 - root - INFO - enter the dta ingestion method or component
+2026-04-12 18:29:27,170 - root - INFO - read the dataset as dataframe
+2026-04-12 18:29:27,177 - root - INFO - train test split initated
+2026-04-12 18:29:27,187 - root - INFO - ingestion of the data is compleated
+2026-04-12 18:29:27,234 - root - INFO - read train and test compleated
+2026-04-12 18:29:27,234 - root - INFO - obtaning preprocessing object
+2026-04-12 18:29:27,234 - root - INFO - Numerical columns standard scaling compleated
+2026-04-12 18:29:27,234 - root - INFO - catorical columns encoding compleated
+2026-04-12 18:29:27,234 - root - INFO - appling preprocessing object on training and testing dataframe.
