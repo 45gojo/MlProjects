@@ -1,0 +1,8 @@
+2026-04-12 20:14:08,219 - root - INFO - Entered data ingestion method
+2026-04-12 20:14:08,235 - root - INFO - Read dataset successfully
+2026-04-12 20:14:08,255 - root - INFO - Data ingestion completed
+2026-04-12 20:14:08,531 - root - INFO - Read train and test data
+2026-04-12 20:14:08,533 - root - INFO - Preprocessor object created successfully
+2026-04-12 20:14:08,585 - root - INFO - Preprocessing completed
+2026-04-12 20:14:08,594 - root - INFO - Splitting data
+2026-04-12 20:14:15,093 - root - INFO - Best model: LinearRegression | Score: 0.8804332983749564
