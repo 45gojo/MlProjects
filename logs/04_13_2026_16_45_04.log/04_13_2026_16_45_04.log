@@ -1,0 +1,28 @@
+[ 2026-04-13 16:45:04,774 ] 23 root - INFO - Entered data ingestion method
+[ 2026-04-13 16:45:04,802 ] 26 root - INFO - Read dataset successfully
+[ 2026-04-13 16:45:04,826 ] 37 root - INFO - Data ingestion completed
+[ 2026-04-13 16:45:04,870 ] 67 root - INFO - Read train and test data
+[ 2026-04-13 16:45:04,870 ] 55 root - INFO - Preprocessor object created successfully
+[ 2026-04-13 16:45:04,911 ] 85 root - INFO - Preprocessing completed
+[ 2026-04-13 16:45:04,919 ] 34 root - INFO - Splitting data
+[ 2026-04-13 16:45:04,919 ] 116 root - INFO - Using hyperparameter tuning for models
+[ 2026-04-13 16:45:04,919 ] 122 root - INFO - Tuning LinearRegression...
+[ 2026-04-13 16:45:04,937 ] 122 root - INFO - Tuning DecisionTree...
+[ 2026-04-13 16:45:11,736 ] 156 root - INFO - DecisionTree best params: {'min_samples_split': 2, 'min_samples_leaf': 4, 'max_depth': 5}
+[ 2026-04-13 16:45:11,736 ] 157 root - INFO - DecisionTree score: 0.8241
+[ 2026-04-13 16:45:11,736 ] 122 root - INFO - Tuning RandomForest...
+[ 2026-04-13 16:45:23,252 ] 156 root - INFO - RandomForest best params: {'n_estimators': 200, 'min_samples_split': 5, 'min_samples_leaf': 4, 'max_depth': 20}
+[ 2026-04-13 16:45:23,252 ] 157 root - INFO - RandomForest score: 0.8528
+[ 2026-04-13 16:45:23,252 ] 122 root - INFO - Tuning GradientBoosting...
+[ 2026-04-13 16:45:42,478 ] 156 root - INFO - GradientBoosting best params: {'subsample': 0.9, 'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.1}
+[ 2026-04-13 16:45:42,478 ] 157 root - INFO - GradientBoosting score: 0.8732
+[ 2026-04-13 16:45:42,479 ] 122 root - INFO - Tuning AdaBoost...
+[ 2026-04-13 16:45:58,390 ] 156 root - INFO - AdaBoost best params: {'n_estimators': 200, 'learning_rate': 1.0}
+[ 2026-04-13 16:45:58,391 ] 157 root - INFO - AdaBoost score: 0.8533
+[ 2026-04-13 16:45:58,391 ] 122 root - INFO - Tuning KNN...
+[ 2026-04-13 16:46:04,963 ] 156 root - INFO - KNN best params: {'weights': 'distance', 'p': 1, 'n_neighbors': 15}
+[ 2026-04-13 16:46:04,963 ] 157 root - INFO - KNN score: 0.5887
+[ 2026-04-13 16:46:04,963 ] 122 root - INFO - Tuning XGBoost...
+[ 2026-04-13 16:46:06,752 ] 156 root - INFO - XGBoost best params: {'subsample': 0.8, 'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.1}
+[ 2026-04-13 16:46:06,752 ] 157 root - INFO - XGBoost score: 0.8617
+[ 2026-04-13 16:46:06,752 ] 191 root - INFO - Best model: LinearRegression | Score: 0.8804332983749564

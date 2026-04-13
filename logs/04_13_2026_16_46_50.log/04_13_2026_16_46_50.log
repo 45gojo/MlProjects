@@ -1,0 +1,6 @@
+[ 2026-04-13 16:46:50,809 ] 23 root - INFO - Entered data ingestion method
+[ 2026-04-13 16:46:50,815 ] 26 root - INFO - Read dataset successfully
+[ 2026-04-13 16:46:50,835 ] 37 root - INFO - Data ingestion completed
+[ 2026-04-13 16:46:50,883 ] 67 root - INFO - Read train and test data
+[ 2026-04-13 16:46:50,883 ] 55 root - INFO - Preprocessor object created successfully
+[ 2026-04-13 16:46:50,899 ] 85 root - INFO - Preprocessing completed

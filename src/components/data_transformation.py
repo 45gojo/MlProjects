@@ -40,9 +40,10 @@ class DataTransformation:
                 ('scaler', StandardScaler())
             ])
 
+            # IMPORTANT: Added handle_unknown='ignore' to handle new categories
             cat_pipeline = Pipeline([
                 ('imputer', SimpleImputer(strategy='most_frequent')),
-                ('one_hot', OneHotEncoder()),
+                ('one_hot', OneHotEncoder(handle_unknown='ignore', sparse_output=False)),  # KEY CHANGE
                 ('scaler', StandardScaler(with_mean=False))
             ])
 
